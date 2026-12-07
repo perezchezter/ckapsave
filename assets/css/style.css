@@ -1,0 +1,214 @@
+:root {
+    --bg-canvas:      #F5F7FA;
+    --bg-surface:     #FFFFFF;
+    --brand-primary:  #5B3CC4;
+    --brand-hover:    #4829A8;
+    --brand-tint:     #EFEAFE;
+    --accent-mint:    #10B981;
+    --mint-tint:      #ECFDF5;
+    --text-main:      #1E1B2E;
+    --text-muted:     #5E5A72;
+    --border-line:    #E2DFEC;
+    --status-danger:  #DC2626;
+    --danger-tint:    #FEF2F2;
+    --status-warning: #D97706;
+    --warning-tint:   #FFFBEB;
+}
+
+body {
+    background-color: var(--bg-canvas);
+    color: var(--text-main);
+    font-family: 'Inter', 'Segoe UI', system-ui, sans-serif;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    flex: 1;
+}
+
+/* Navbar */
+.app-navbar {
+    background-color: var(--brand-primary);
+    color: #FFFFFF;
+    border-bottom: 3px solid var(--accent-mint);
+}
+
+.brand-logo {
+    color: #FFFFFF;
+    font-size: 1.35rem;
+    font-weight: 700;
+    text-decoration: none;
+    letter-spacing: -0.02em;
+}
+
+.brand-logo:hover {
+    color: #FFFFFF;
+}
+
+.coop-pill {
+    background-color: rgba(255, 255, 255, 0.16);
+    color: #FFFFFF;
+    padding: 0.25rem 0.65rem;
+    border-radius: 999px;
+    font-size: 0.85rem;
+    font-weight: 500;
+}
+
+.code-pill {
+    background-color: var(--accent-mint);
+    color: #064E3B;
+    font-family: 'Consolas', monospace;
+    padding: 0.22rem 0.6rem;
+    border-radius: 6px;
+    font-size: 0.82rem;
+    font-weight: 700;
+}
+
+.user-pill {
+    color: #E9D5FF;
+    font-size: 0.85rem;
+    padding: 0.25rem 0.5rem;
+}
+
+.nav-link-item {
+    color: rgba(255, 255, 255, 0.88);
+    text-decoration: none;
+    padding: 0.35rem 0.7rem;
+    border-radius: 6px;
+    font-size: 0.9rem;
+    font-weight: 500;
+}
+
+.nav-link-item:hover,
+.nav-link-item.active {
+    background-color: rgba(255, 255, 255, 0.18);
+    color: #FFFFFF;
+}
+
+/* Cards & Surfaces */
+.surface-card {
+    background-color: var(--bg-surface);
+    border: 1px solid var(--border-line);
+    border-radius: 10px;
+    padding: 1.25rem;
+    box-shadow: 0 1px 3px rgba(30, 27, 46, 0.04);
+}
+
+.stat-card {
+    background-color: var(--bg-surface);
+    border: 1px solid var(--border-line);
+    border-left: 4px solid var(--brand-primary);
+    border-radius: 10px;
+    padding: 1rem 1.15rem;
+    height: 100%;
+}
+
+.stat-card.mint {
+    border-left-color: var(--accent-mint);
+}
+
+.stat-card.danger {
+    border-left-color: var(--status-danger);
+}
+
+.stat-label {
+    color: var(--text-muted);
+    font-size: 0.82rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+}
+
+.stat-value {
+    font-family: 'Consolas', monospace;
+    font-size: 1.45rem;
+    font-weight: 700;
+    margin-top: 0.25rem;
+}
+
+/* Buttons */
+.btn-violet {
+    background-color: var(--brand-primary);
+    border-color: var(--brand-primary);
+    color: #FFFFFF;
+    font-weight: 500;
+}
+
+.btn-violet:hover {
+    background-color: var(--brand-hover);
+    border-color: var(--brand-hover);
+    color: #FFFFFF;
+}
+
+.btn-mint {
+    background-color: var(--accent-mint);
+    border-color: var(--accent-mint);
+    color: #FFFFFF;
+    font-weight: 600;
+}
+
+.btn-mint:hover {
+    background-color: #059669;
+    border-color: #059669;
+    color: #FFFFFF;
+}
+
+/* Form Focus */
+.form-control:focus,
+.form-select:focus {
+    border-color: var(--brand-primary);
+    box-shadow: 0 0 0 0.2rem rgba(91, 60, 196, 0.18);
+}
+
+/* Status Badges */
+.status-badge {
+    display: inline-block;
+    padding: 0.22rem 0.6rem;
+    border-radius: 999px;
+    font-size: 0.78rem;
+    font-weight: 600;
+}
+
+.badge-mint {
+    background-color: var(--mint-tint);
+    color: #065F46;
+    border: 1px solid #A7F3D0;
+}
+
+.badge-violet {
+    background-color: var(--brand-tint);
+    color: var(--brand-primary);
+    border: 1px solid #DDD6FE;
+}
+
+.badge-danger {
+    background-color: var(--danger-tint);
+    color: var(--status-danger);
+    border: 1px solid #FECACA;
+}
+
+.badge-warning {
+    background-color: var(--warning-tint);
+    color: var(--status-warning);
+    border: 1px solid #FDE68A;
+}
+
+.mono {
+    font-family: 'Consolas', monospace;
+}
+
+.table thead th {
+    background-color: var(--brand-tint);
+    color: var(--text-main);
+    font-size: 0.83rem;
+    text-transform: uppercase;
+    letter-spacing: 0.02em;
+    border-bottom: 1px solid var(--border-line);
+}
+
+.app-footer {
+    background-color: var(--bg-surface);
+    border-top: 1px solid var(--border-line);
+}
