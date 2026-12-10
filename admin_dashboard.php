@@ -207,7 +207,7 @@ include 'includes/header.php';
         <button class="nav-link fw-semibold" data-bs-toggle="tab" data-bs-target="#tabSubquery" type="button">High-Value Loan Types</button>
     </li>
     <li class="nav-item">
-        <button class="nav-link fw-semibold" data-bs-toggle="tab" data-bs-target="#tabAudit" type="button">Trigger Rejections &amp; Audit Trail</button>
+        <button class="nav-link fw-semibold" data-bs-toggle="tab" data-bs-target="#tabAudit" type="button">Rejections &amp; Audit Trail</button>
     </li>
 </ul>
 
@@ -358,7 +358,6 @@ include 'includes/header.php';
     <!-- TAB 4: SUBQUERY -->
     <div class="tab-pane fade" id="tabSubquery">
         <div class="surface-card">
-            <span class="status-badge badge-violet mb-1">GROUP BY + HAVING SUBQUERY</span>
             <h2 class="h5 fw-bold mb-3">Loan Types Exceeding Cooperative-Wide Disbursed Average</h2>
             <div class="table-responsive">
                 <table class="table table-hover align-middle mb-0">

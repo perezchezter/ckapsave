@@ -1,14 +1,14 @@
 :root {
-    --bg-canvas:      #F5F7FA;
+    --bg-canvas:      #F1F5F9;
     --bg-surface:     #FFFFFF;
-    --brand-primary:  #5B3CC4;
-    --brand-hover:    #4829A8;
-    --brand-tint:     #EFEAFE;
+    --brand-primary:  #0F172A;
+    --brand-hover:    #1E293B;
+    --brand-tint:     #E2E8F0;
     --accent-mint:    #10B981;
     --mint-tint:      #ECFDF5;
-    --text-main:      #1E1B2E;
-    --text-muted:     #5E5A72;
-    --border-line:    #E2DFEC;
+    --text-main:      #090D16;
+    --text-muted:     #475569;
+    --border-line:    #CBD5E1;
     --status-danger:  #DC2626;
     --danger-tint:    #FEF2F2;
     --status-warning: #D97706;
@@ -32,7 +32,6 @@ main {
 .app-navbar {
     background-color: var(--brand-primary);
     color: #FFFFFF;
-    border-bottom: 3px solid var(--accent-mint);
 }
 
 .brand-logo {
@@ -48,7 +47,7 @@ main {
 }
 
 .coop-pill {
-    background-color: rgba(255, 255, 255, 0.16);
+    background-color: rgba(255, 255, 255, 0.14);
     color: #FFFFFF;
     padding: 0.25rem 0.65rem;
     border-radius: 999px;
@@ -67,7 +66,7 @@ main {
 }
 
 .user-pill {
-    color: #E9D5FF;
+    color: #CBD5E1;
     font-size: 0.85rem;
     padding: 0.25rem 0.5rem;
 }
@@ -83,7 +82,7 @@ main {
 
 .nav-link-item:hover,
 .nav-link-item.active {
-    background-color: rgba(255, 255, 255, 0.18);
+    background-color: rgba(255, 255, 255, 0.16);
     color: #FFFFFF;
 }
 
@@ -93,7 +92,7 @@ main {
     border: 1px solid var(--border-line);
     border-radius: 10px;
     padding: 1.25rem;
-    box-shadow: 0 1px 3px rgba(30, 27, 46, 0.04);
+    box-shadow: 0 1px 3px rgba(9, 13, 22, 0.05);
 }
 
 .stat-card {
@@ -136,7 +135,8 @@ main {
     font-weight: 500;
 }
 
-.btn-violet:hover {
+.btn-violet:hover,
+.btn-violet:focus {
     background-color: var(--brand-hover);
     border-color: var(--brand-hover);
     color: #FFFFFF;
@@ -149,7 +149,8 @@ main {
     font-weight: 600;
 }
 
-.btn-mint:hover {
+.btn-mint:hover,
+.btn-mint:focus {
     background-color: #059669;
     border-color: #059669;
     color: #FFFFFF;
@@ -159,7 +160,7 @@ main {
 .form-control:focus,
 .form-select:focus {
     border-color: var(--brand-primary);
-    box-shadow: 0 0 0 0.2rem rgba(91, 60, 196, 0.18);
+    box-shadow: 0 0 0 0.2rem rgba(15, 23, 42, 0.18);
 }
 
 /* Status Badges */
@@ -180,7 +181,7 @@ main {
 .badge-violet {
     background-color: var(--brand-tint);
     color: var(--brand-primary);
-    border: 1px solid #DDD6FE;
+    border: 1px solid #94A3B8;
 }
 
 .badge-danger {
@@ -206,6 +207,31 @@ main {
     text-transform: uppercase;
     letter-spacing: 0.02em;
     border-bottom: 1px solid var(--border-line);
+}
+
+/* Bootstrap Tabs & High-Contrast Guards (Prevents blue text on midnight backgrounds) */
+.nav-tabs .nav-link {
+    color: var(--text-muted);
+}
+
+.nav-tabs .nav-link:hover {
+    color: var(--brand-primary);
+}
+
+.nav-tabs .nav-link.active {
+    color: var(--brand-primary);
+    border-bottom: 2px solid var(--brand-primary);
+}
+
+.app-navbar a:not(.code-pill),
+.app-navbar .text-primary,
+.btn-violet,
+.btn-violet:hover,
+.btn-violet:focus,
+.bg-primary,
+.bg-primary a,
+.bg-primary .text-primary {
+    color: #FFFFFF !important;
 }
 
 .app-footer {
